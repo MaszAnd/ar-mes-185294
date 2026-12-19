@@ -1,0 +1,9 @@
+Projekt 34
+Układ: belka utwierdzona obustronnie, siła na środku rozpiętości (pas L/10 na górze)
+Wymiary: L = 140 mm (x), B = 8 mm (y), H = 12 mm (z)
+Materiał: tytan Grade 5 (E = 110000 MPa, ν = 0.34, granica plastyczności ok. 880 MPa)
+Obciążenie: F = 2500 N
+Utwierdzenie: ściany x = 0 i x = L
+Kolor: naprężenie zredukowane von Misesa σ_vm [MPa], zakres w legenda_34.png
+Plik odkształcony: przemieszczenia powiększone ×50
+Jednostki w plikach .ply: milimetry (w Blenderze skala 0.001)
